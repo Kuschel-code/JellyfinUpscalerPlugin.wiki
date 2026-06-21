@@ -10,7 +10,7 @@
 
 ## 🐳 **DOCKER**
 - **[🐳 Docker Setup](Docker-Setup)**
-- **[🔐 SSH Remote Transcoding](SSH-Remote-Transcoding)**
+- **[🔌 GPU Offload (HTTP)](SSH-Remote-Transcoding)**
 - **[🖥️ Docker Variants](Docker-Variants)**
 
 ---
